@@ -3,9 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Assignment 1</title>
+    <title>DOM and Event Handling</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    Hello World
+
+    <header>
+        <h2 id="greeting">Hello</h2>
+    </header>
+
+    <div class="container">
+
+        <!-- Color Boxes -->
+        <div class="color-container">
+
+            <div class="box" data-color="red">Red</div>
+
+            <div class="box" data-color="blue">Blue</div>
+
+            <div class="box" data-color="green">Green</div>
+
+            <div class="box" data-color="yellow">Yellow</div>
+
+        </div>
+
+        <!-- Greeting Section -->
+        <div class="greet-container">
+
+            <input
+                type="text"
+                id="nameInput"
+                placeholder="Enter your name"
+            >
+
+            <button id="greetBtn">Greet</button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
